@@ -1,0 +1,47 @@
+/* Design tokens: the ONLY place raw colours, sizes and timings live (docs/STYLE.md). Components use var(--*) only.
+   Theme "Sunny garden": sky blue and cream, coral main button, gold stars. Light/dark follows the system; data-theme="light|dark" overrides. */
+:root {
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --fs-sm: 1.0625rem; --fs-md: 1.25rem; --fs-lg: 1.45rem; --fs-xl: 1.9rem;
+  --lh: 1.5; --fw-bold: 700;
+  --r-sm: 8px; --r-md: 16px; --r-pill: 999px;
+  --tap: 60px; --tap-min: 48px; --focus-w: 3px;
+  --fs-huge: 3.5rem; --fs-tile: 2.25rem;
+  --content: 640px;
+  --dur-ui: 180ms; --ease-out: cubic-bezier(.2, .8, .2, 1);
+
+  --c-bg: #F3FAFF; --c-sky: #BFE3FA; --c-hill: #BFE5B5; --c-surface: #FFFFFF;
+  --c-text: #17324D; --c-muted: #3F5870; --c-line: #5F8FB3; --c-edge: #9DB9CE; --c-shine: rgba(255, 255, 255, .45);
+  --c-primary: #C8401F; --c-on-primary: #FFFFFF; --c-edge-primary: #8C2A12;
+  --c-gold: #F2B01E; --c-gold-edge: #B77900; --c-card-back: #2F6FB0;
+  --c-ok: #1B7F4B; --c-danger: #B3261E; --c-warn: #8A5A00;
+  --g-sudoku: #CFE3F7; --g-sums: #D5EFC8; --g-pairs: #FAD4CB; --g-order: #FFE9A8;
+  --g-odd: #E1D6F5; --g-change: #FFD9A8; --g-missing: #C9EEE6; --g-glance: #FBD0E3;
+  --g-digits: #D9E4FF; --g-bigger: #FDE2D3; --g-stroop: #F5D9F0; --g-idiom: #E8D9C5; --g-clock: #D3EEF2; --g-tiles: #CDEBD0; --g-slide: #E6E0CF; --g-merge: #F8E5A0;
+  --ink-blue: #56B4E9; --ink-orange: #E69F00; --ink-green: #00B386; --ink-purple: #D68FB8; --c-ink-bg: #10243A;
+}
+:root[data-theme="dark"] {
+  --c-bg: #0F2236; --c-sky: #17314A; --c-hill: #1F4A33; --c-surface: #17314A;
+  --c-text: #EAF4FF; --c-muted: #A9C2D8; --c-line: #6E93B3; --c-edge: #07121D; --c-shine: rgba(255, 255, 255, .18);
+  --c-primary: #FF8A65; --c-on-primary: #3A1204; --c-edge-primary: #A3472B;
+  --c-gold: #F2B01E; --c-gold-edge: #8A5A00; --c-card-back: #5A97D6;
+  --c-ok: #4ADE80; --c-danger: #F87171; --c-warn: #FBBF24;
+  --g-sudoku: #2A4A6B; --g-sums: #2E5A3A; --g-pairs: #6B3A30; --g-order: #6B5A20;
+  --g-odd: #4A3D75; --g-change: #6B4A20; --g-missing: #1F5A52; --g-glance: #6B2F4E;
+  --g-digits: #2B3F75; --g-bigger: #6B4030; --g-stroop: #5E3A5A; --g-idiom: #5E4A33; --g-clock: #245560; --g-tiles: #2A5A38; --g-slide: #55493A; --g-merge: #5E5424;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c-bg: #0F2236; --c-sky: #17314A; --c-hill: #1F4A33; --c-surface: #17314A;
+    --c-text: #EAF4FF; --c-muted: #A9C2D8; --c-line: #6E93B3; --c-edge: #07121D; --c-shine: rgba(255, 255, 255, .18);
+    --c-primary: #FF8A65; --c-on-primary: #3A1204; --c-edge-primary: #A3472B;
+    --c-gold: #F2B01E; --c-gold-edge: #8A5A00; --c-card-back: #5A97D6;
+    --c-ok: #4ADE80; --c-danger: #F87171; --c-warn: #FBBF24;
+    --g-sudoku: #2A4A6B; --g-sums: #2E5A3A; --g-pairs: #6B3A30; --g-order: #6B5A20;
+    --g-odd: #4A3D75; --g-change: #6B4A20; --g-missing: #1F5A52; --g-glance: #6B2F4E;
+    --g-digits: #2B3F75; --g-bigger: #6B4030; --g-stroop: #5E3A5A; --g-idiom: #5E4A33; --g-clock: #245560; --g-tiles: #2A5A38; --g-slide: #55493A; --g-merge: #5E5424;
+  }
+}
+@media (prefers-reduced-motion: reduce) { :root { --dur-ui: 0ms; } }
+:root[data-big] { font-size: 118%; }
