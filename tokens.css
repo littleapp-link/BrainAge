@@ -1,0 +1,41 @@
+/* Design tokens: the ONLY place raw colours, sizes and timings live (docs/STYLE.md). Components use var(--*) only.
+   Theme "Toy box" (D-033): warm cream lobby, orange pill buttons, dark wooden boards, candy-coloured pieces. */
+:root {
+  /* 推銀機 machine (D-049): night purple panels, gold trim, metal */
+  --dz-night: rgba(27, 15, 38, .82);
+  --dz-gold-hi: #ffe07a;
+  --dz-gold: #f2a900;
+  --dz-gold-trim: #f5b800;
+  --dz-plum: #4a0f6e;
+  --dz-lost: #ff9aa2;
+  --dz-frame: #c9a46a;
+  --dz-frame-edge: #7a5a2a;
+  --dz-ink: #3a2a1a; --dz-xp: #7be08c; --dz-low: #ff8a80; --dz-lilac: #efe4ff;
+  --dz-amber: #e88a00; --dz-amber-edge: #8a4a00; --dz-amber-shadow: #b37a00; --dz-ruby: #c4122f; --dz-focus: #3b8cff;
+  --dz-banner-top: max(21%, 128px); /* the banner never covers the coin count and refill timer */
+  --dz-silver-hi: #ffffff; --dz-silver: #c3cdd5; --dz-silver-lo: #6d7a84;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --fs-sm: .9rem; --fs-md: 1.05rem; --fs-lg: 1.3rem; --fs-xl: 1.8rem; --fs-huge: 3.2rem;
+  --lh: 1.45; --fw-bold: 800;
+  --r-sm: 8px; --r-md: 14px; --r-lg: 22px; --r-pill: 999px;
+  --tap: 52px; --tap-min: 44px; --content: 520px;
+  --dur-ui: 160ms; --ease-out: cubic-bezier(.2, .8, .2, 1); --ease-back: cubic-bezier(.34, 1.56, .64, 1);
+
+  --c-bg: #EFE9DF; --c-bg2: #E3DACB; --c-panel: #FBF5E8; --c-dash: #C9A97A;
+  --c-text: #3A2416; --c-muted: #7A6250; --c-white: #FFFFFF;
+  --c-orange: #E08A10; --c-orange-hi: #F7B23B; --c-orange-edge: #A86408;
+  --c-board: #3A2416; --c-board-2: #4E3220; --c-cell: #5C3D28; --c-gold: #E7C25A; --c-gold-edge: #9A7420;
+  --c-ok: #2FA35B; --c-danger: #E0453A; --c-shade: rgba(58, 36, 22, .35); --c-veil: rgba(30, 18, 10, .55);
+  --k-red: #F0435A; --k-orange: #FF8A3D; --k-yellow: #F7C531; --k-green: #34C46B; --k-blue: #3B8CFF;
+  --k-purple: #B45CFF; --k-pink: #FF6FB5; --k-cyan: #2EC4D6; --k-brown: #A0683F; --k-lime: #A6D92E; --k-grey: #9AA5B1;
+  --t-1: #9BC53D; --t-2: #F2C12E; --t-3: #E8743B; --t-4: #C0582B; --t-5: #F0A030;
+  --n-2: #F7E9D2; --n-4: #F5DDB0; --n-8: #F4A261; --n-16: #F28C3C; --n-32: #EE6A3C; --n-64: #E8473A;
+  --n-128: #EDCF72; --n-256: #EDCC61; --n-512: #EDC850; --n-1024: #EDC53F; --n-2048: #EDC22E; --n-big: #3C3A32;
+}
+@media (prefers-reduced-motion: reduce) { :root { --dur-ui: 0ms; } }
+:root {
+  /* polish (BA-37): soft backdrop dots, shine and shade used on every piece */
+  --c-dot: rgba(194, 122, 14, .10); --c-glow: rgba(255, 214, 120, .55);
+  --shine: rgba(255, 255, 255, .55); --shade: rgba(0, 0, 0, .22); --drop: 0 3px 6px rgba(58, 36, 22, .28);
+}

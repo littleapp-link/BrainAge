@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><!-- Sliding-puzzle picture: an original Victoria Harbour scene, busy enough that every tile looks different. -->
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A6B"/><stop offset=".55" stop-color="#FFD27A"/><stop offset="1" stop-color="#FFE9B8"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E8BC0"/><stop offset="1" stop-color="#145A86"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#sky)"/>
+<circle cx="300" cy="80" r="42" fill="#FFF4C9"/><circle cx="300" cy="80" r="30" fill="#FFE27A"/>
+<g fill="#FFFFFF" opacity=".85"><ellipse cx="80" cy="60" rx="46" ry="14"/><ellipse cx="110" cy="50" rx="30" ry="14"/><ellipse cx="210" cy="120" rx="36" ry="10"/></g>
+<g fill="#7B4FA0" opacity=".9"><path d="M0 170 Q60 110 130 150 T260 140 T400 150 V230 H0Z"/></g>
+<path d="M0 190 Q90 150 170 180 T330 170 T400 175 V240 H0Z" fill="#4E8F5A"/>
+<g>
+<rect x="18" y="160" width="34" height="90" fill="#3D5A80"/><rect x="58" y="130" width="28" height="120" fill="#E07A5F"/>
+<rect x="92" y="175" width="40" height="75" fill="#81B29A"/><path d="M140 250 V120 L160 90 L180 120 V250Z" fill="#5C6B9C"/>
+<rect x="188" y="150" width="30" height="100" fill="#F2CC8F"/><rect x="224" y="110" width="26" height="140" fill="#C0566B"/>
+<rect x="256" y="165" width="44" height="85" fill="#3D405B"/><rect x="306" y="140" width="30" height="110" fill="#E9A23B"/>
+<rect x="342" y="180" width="40" height="70" fill="#6A994E"/>
+</g>
+<g fill="#FFF3B0">
+<rect x="24" y="170" width="6" height="8"/><rect x="38" y="190" width="6" height="8"/><rect x="24" y="210" width="6" height="8"/>
+<rect x="64" y="140" width="6" height="8"/><rect x="74" y="165" width="6" height="8"/><rect x="64" y="195" width="6" height="8"/>
+<rect x="100" y="185" width="8" height="6"/><rect x="116" y="205" width="8" height="6"/><rect x="152" y="130" width="6" height="10"/>
+<rect x="152" y="170" width="6" height="10"/><rect x="194" y="165" width="6" height="8"/><rect x="206" y="190" width="6" height="8"/>
+<rect x="230" y="125" width="6" height="8"/><rect x="238" y="160" width="6" height="8"/><rect x="230" y="200" width="6" height="8"/>
+<rect x="264" y="178" width="8" height="6"/><rect x="282" y="200" width="8" height="6"/><rect x="312" y="155" width="6" height="8"/>
+<rect x="322" y="185" width="6" height="8"/><rect x="350" y="195" width="8" height="6"/><rect x="366" y="215" width="8" height="6"/>
+</g>
+<rect y="250" width="400" height="150" fill="url(#sea)"/>
+<g stroke="#9FD3F0" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8">
+<path d="M20 290 q15 -8 30 0"/><path d="M120 275 q15 -8 30 0"/><path d="M300 285 q15 -8 30 0"/><path d="M60 360 q15 -8 30 0"/><path d="M340 350 q15 -8 30 0"/><path d="M220 380 q15 -8 30 0"/>
+</g>
+<g transform="translate(70 270)">
+<path d="M0 60 H150 L130 85 H20Z" fill="#7A3E1D"/>
+<path d="M40 58 V-10 Q75 10 70 58Z" fill="#D7263D"/><path d="M80 58 V0 Q110 18 105 58Z" fill="#E8505B"/><path d="M110 58 V20 Q130 32 128 58Z" fill="#F08A4B"/>
+<g stroke="#5A2A12" stroke-width="2"><line x1="40" y1="5" x2="66" y2="18"/><line x1="40" y1="25" x2="68" y2="35"/><line x1="80" y1="15" x2="102" y2="27"/><line x1="80" y1="35" x2="104" y2="43"/></g>
+</g>
+<g transform="translate(260 320)">
+<path d="M0 30 H110 L100 48 H10Z" fill="#FFFFFF"/><rect x="15" y="12" width="80" height="18" fill="#2F9E44"/><rect x="25" y="16" width="10" height="8" fill="#CFF4FF"/><rect x="42" y="16" width="10" height="8" fill="#CFF4FF"/><rect x="59" y="16" width="10" height="8" fill="#CFF4FF"/><rect x="76" y="16" width="10" height="8" fill="#CFF4FF"/>
+</g>
+<g fill="#FFFFFF"><path d="M330 70 l10 4 l10 -4 l-10 2z"/><path d="M180 60 l8 3 l8 -3 l-8 2z"/></g>
+</svg>
